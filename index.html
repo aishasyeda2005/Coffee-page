@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coffee House | Order Coffee</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="brand">Drinkso.</div>
+    <nav class="nav-links">
+      <a href="#" class="active">Home</a>
+      <a href="#">Menu</a>
+      <a href="#">Story</a>
+      <a href="#">Contact</a>
+    </nav>
+    <div class="nav-icons">
+      <span>&#128269;</span>
+      <span>&#128100;</span>
+      <span>&#128722;</span>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-text left">
+        <span class="reveal-word" id="word-order">ORDER</span>
+      </div>
+
+      <div class="hero-cup-wrap">
+        <div class="hero-cup" id="hero-cup">
+          <img src="images/hero-cup (3).png" alt="Iced Coffee">
+        </div>
+      </div>
+
+      <div class="hero-text right">
+        <span class="reveal-word" id="word-coffee">COFFEE</span>
+        <span class="welcome-script">Welcome</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU SECTION -->
+  <section class="menu-section">
+    <div class="menu-heading">
+      <h2>Menu <span class="script-small">drinks</span></h2>
+      <button class="outline-btn">My Basket</button>
+    </div>
+
+    <div class="menu-tabs">
+      <button class="tab active" data-cat="all">Iced coffee</button>
+      <button class="tab" data-cat="milk">Milk-Based Coffee</button>
+      <button class="tab" data-cat="classic">Classic Coffee</button>
+      <button class="tab" data-cat="specialty">Specialty Coffee</button>
+      <button class="tab" data-cat="sweet">Sweet Coffee</button>
+    </div>
+
+    <div class="menu-row">
+      <button class="arrow left-arrow" aria-label="Scroll left">&#10094;</button>
+      <div class="menu-grid" id="menu-row-1"></div>
+      <button class="arrow right-arrow" aria-label="Scroll right">&#10095;</button>
+    </div>
+
+    <div class="menu-row">
+      <button class="arrow left-arrow" aria-label="Scroll left">&#10094;</button>
+      <div class="menu-grid" id="menu-row-2"></div>
+      <button class="arrow right-arrow" aria-label="Scroll right">&#10095;</button>
+    </div>
+
+    <div class="see-all-wrap">
+      <button class="fill-btn">See all</button>
+    </div>
+  </section>
+
+  <!-- PROMO BANNER -->
+  <section class="promo-banner">
+    <div class="promo-text">
+      <div class="promo-label">
+        <h3>New</h3>
+        <span class="script-small">drink</span>
+      </div>
+      <h1 class="promo-title">drink</h1>
+      <h2 class="promo-subtitle">Iced Latte</h2>
+      <p class="promo-desc">An iced latte is a refreshing cold coffee drink made with espresso, chilled milk, and ice.
+        Many people enjoy customizing their iced latte by adding flavors like vanilla, caramel, or hazelnut to make it even more delicious.</p>
+
+      <div class="promo-tags">
+        <div class="tag-item">
+          <strong>3</strong>
+          <div>
+            <span>Syrups</span>
+            <small>caramel, coconut</small>
+          </div>
+        </div>
+      
+        <div class="tag-item">
+          <strong>20%</strong>
+          <span>Sale</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="promo-price-wrap">
+      <span class="new-price">6.50$</span>
+      <span class="old-price">7.00$</span>
+    </div>
+
+    <div class="promo-images">
+      <img class="promo-cup" src="images/ice-coffee1.png" alt="Iced Latte">
+    </div>
+  </section>
+
+<script src="script.js"></script>
+</body>
+</html>
